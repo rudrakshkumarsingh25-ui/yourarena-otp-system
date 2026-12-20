@@ -1,0 +1,28 @@
+
+{
+  "name": "yourarena-otp-system",
+  "version": "1.0.0",
+  "description": "A reusable Node.js and Express email OTP verification system using Gmail SMTP.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "otp",
+    "email-verification",
+    "nodejs",
+    "express",
+    "nodemailer",
+    "gmail-smtp"
+  ],
+  "author": "YOURARENA",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "nodemailer": "^10.6.7"
+  }
+}
